@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:36:05.462Z",
+  "updated": "2026-12-13T09:21:22.634Z",
   "source": "2026-08-03.json",
   "indices": [
     {
@@ -15941,7 +15941,7 @@
       "volume": 4786215,
       "live": true,
       "amplitude": 3.56,
-      "w52High": 114.97,
+      "w52High": 114.81,
       "w52Low": 80.46,
       "rangePos": 3.3,
       "avg30": 85.79,
